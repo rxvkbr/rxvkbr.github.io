@@ -30,3 +30,5 @@ Andrew Amand: головна сторінка з усіма проєктами �
 - `tools/flatten_mirror.py` — переносить свіжу копію Webflow у корінь сайту.
 - `tools/build_pages.py` — збирає `index.html` і `arkhiv/index.html`.
 - `.github/workflows/mirror-webflow.yml` — ручне оновлення копії з Webflow, поки старі сторінки там ще опубліковані.
+
+Сайт публікується через GitHub Pages з гілки main, папка / (root).
