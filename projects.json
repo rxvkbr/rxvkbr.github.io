@@ -8,7 +8,18 @@
       "text": "Сатиричне українське радіо, музику якого браузер пише наживо. Сім станцій, без семплів і без петель.",
       "en": "A satirical Ukrainian radio station whose music the browser composes live.",
       "url": "https://minvaibvet.pp.ua",
-      "code": "https://github.com/rxvkbr/minvaibvet"
+      "code": "https://github.com/rxvkbr/minvaibvet",
+      "okop": true
+    },
+    {
+      "id": "novynarnia",
+      "title": "Новинарня",
+      "kind": "новини · накази",
+      "text": "Відділ новин Мінвайбвету: накази, реєстр і журнал змін Вайбкет FM.",
+      "en": "The newsroom of Мінвайбвет: decrees, register and changelog of Вайбкет FM.",
+      "url": "https://minvaibvet.pp.ua/novynarnia.html",
+      "code": "https://github.com/rxvkbr/minvaibvet",
+      "okop": true
     },
     {
       "id": "hurtok",
@@ -39,7 +50,7 @@
     },
     {
       "id": "archive",
-      "title": "Тексти 2025",
+      "title": "Архів 2025",
       "kind": "архів",
       "text": "Статті з психолінгвістики українською та англійською, проза, есеї й фото з першої версії сайту.",
       "en": "Psycholinguistics articles, prose, essays and photos from the first version of the site.",
