@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-15",
+  "projects": [
+    {
+      "id": "vaibket-fm",
+      "title": "Вайбкет FM",
+      "kind": "радіо · застосунок",
+      "text": "Сатиричне українське радіо, музику якого браузер пише наживо. Сім станцій, без семплів і без петель.",
+      "en": "A satirical Ukrainian radio station whose music the browser composes live.",
+      "url": "https://minvaibvet.pp.ua",
+      "code": "https://github.com/rxvkbr/minvaibvet"
+    },
+    {
+      "id": "hurtok",
+      "title": "Гурток нормопсихолінгвістики",
+      "kind": "подкаст · лекції",
+      "text": "Подкаст і відкритий корпус лекцій про те, як мова відділяє, з'єднує і зшиває психіку.",
+      "en": "A podcast and an open corpus of lectures on language and the mind.",
+      "url": "https://rxvkbr.github.io/hurtok-psycholinguistics/",
+      "code": "https://github.com/rxvkbr/hurtok-psycholinguistics"
+    },
+    {
+      "id": "bozhestvienna-komediia",
+      "title": "Божествєнна комедія",
+      "kind": "проза · читалка",
+      "text": "Автобіографічний твір, що росте частинами. Читається просто в браузері.",
+      "en": "An autobiographical work, published part by part, with its own reader.",
+      "url": "https://rxvkbr.github.io/bozhestvienna-komediia/",
+      "code": "https://github.com/rxvkbr/bozhestvienna-komediia"
+    },
+    {
+      "id": "zamok-sutin",
+      "title": "Замок Сутінь",
+      "kind": "гра",
+      "text": "Тривимірна гра про замок, що запускається просто в браузері.",
+      "en": "A 3D castle game that runs in the browser.",
+      "url": "https://rxvkbr.github.io/zamok-sutin/",
+      "code": "https://github.com/rxvkbr/zamok-sutin"
+    },
+    {
+      "id": "archive",
+      "title": "Тексти 2025",
+      "kind": "архів",
+      "text": "Статті з психолінгвістики українською та англійською, проза, есеї й фото з першої версії сайту.",
+      "en": "Psycholinguistics articles, prose, essays and photos from the first version of the site.",
+      "url": "https://rxvkbr.github.io/arkhiv/"
+    }
+  ]
+}
