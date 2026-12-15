@@ -5,7 +5,8 @@
   the old Webflow home becomes home-2025.html (index.html is the new hub);
 - asset links become root-relative (/cdn.prod.website-files.com/...);
 - links to the old home point to /home-2025.html;
-- the Webflow badge is hidden and a small bar links back to the hub.
+- the Webflow badge is hidden and a small bar links back to the hub
+  (2026 restoration style; tools/restore_2026.py updates existing pages).
 Run from the repo root: python3 tools/flatten_mirror.py
 """
 import os, re, shutil, subprocess, sys
@@ -16,11 +17,16 @@ SITE = os.path.join(SRC, "andrew-amand.webflow.io")
 HOSTS = ["cdn.prod.website-files.com", "d3e54v103j8qbb.cloudfront.net"]
 MARK = "<!-- aa-archive-bar -->"
 BAR = MARK + """
-<style>.w-webflow-badge{display:none!important}
-.aa-bar{position:fixed;left:12px;bottom:12px;z-index:9999;font:14px Gotu,sans-serif}
-.aa-bar a{display:inline-block;padding:6px 12px;border-radius:999px;background:#12b981;color:#fff;text-decoration:none}
-.aa-bar a:hover{background:#1fe9a5}</style>
-<div class="aa-bar"><a href="/">← Andrew Amand</a></div>
+<style>.w-webflow-badge{display:none!important}html{scroll-behavior:smooth}
+.aa-bar{position:fixed;left:14px;bottom:14px;z-index:9999;display:flex;gap:6px;font:500 13px 'IBM Plex Mono',ui-monospace,monospace}
+.aa-bar a{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(20,26,24,.86);border:1px solid #2e3934;color:#ede9dc!important;text-decoration:none!important;letter-spacing:.04em;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:color .5s ease,border-color .5s ease}
+.aa-bar a:hover{color:#ff5fb0!important;border-color:#ff5fb0}
+.aa-bar .aa-r{color:#a7afa8!important}
+a{transition:color .5s ease}a:hover{color:#ff5fb0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.aa-bar{display:none}}</style>
+<div class="aa-bar"><a href="/">← Andrew Amand&#948;</a><a class="aa-r" href="/arkhiv/#kolofon" title="Відреставровано у 2026">архів · 2026</a></div>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.footer-14-back-to-top a');if(!a)return;e.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});</script>
 """
 
 def move(src, dst):

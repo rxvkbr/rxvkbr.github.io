@@ -1,0 +1,9 @@
+(function(){
+var K='aa-lang';
+function pick(){try{var s=localStorage.getItem(K);if(s==='uk'||s==='en')return s;}catch(e){}var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<l.length;i++){if(/^uk/i.test(l[i]))return 'uk';}return 'en';}
+function apply(lang){document.querySelectorAll('[data-en]').forEach(function(el){if(!el.hasAttribute('data-uk'))el.setAttribute('data-uk',el.textContent);el.textContent=lang==='en'?el.getAttribute('data-en'):el.getAttribute('data-uk');});document.querySelectorAll('.name .n').forEach(function(n){n.textContent=lang==='en'?'Andrew Aman':'Андрій Аман';});document.documentElement.lang=lang;document.querySelectorAll('.lang a').forEach(function(b){b.classList.toggle('is-on',b.getAttribute('data-lang')===lang);});}
+function init(){if(document.querySelector('.lang')){apply(pick());document.querySelectorAll('.lang a').forEach(function(b){b.addEventListener('click',function(ev){ev.preventDefault();var l=b.getAttribute('data-lang');if(l===document.documentElement.lang)return;try{localStorage.setItem(K,l);}catch(e){}document.body.classList.add('swap');setTimeout(function(){apply(l);document.body.classList.remove('swap');},180);});});}
+var up=document.querySelector('.up');if(up){var f=function(){up.classList.toggle('on',window.scrollY>600);};window.addEventListener('scroll',f,{passive:true});f();}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var t=(a.textContent||'').replace(/\s+/g,' ').trim().toLowerCase();if(a.classList.contains('up')||t==='back to top'||t==='нагору'||a.closest('.footer-14-back-to-top')){e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
