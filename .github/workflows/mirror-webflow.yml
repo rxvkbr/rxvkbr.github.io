@@ -1,0 +1,52 @@
+name: Mirror Webflow site
+
+# Copies the published pages of andrew-amand.webflow.io, with their images,
+# styles and files, into webflow-mirror/ so they live in git.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/webflow-urls.txt
+      - .github/workflows/mirror-webflow.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-webflow
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download pages and their files
+        run: |
+          rm -rf webflow-mirror && mkdir -p webflow-mirror
+          sed 's#^#https://andrew-amand.webflow.io#' tools/webflow-urls.txt > /tmp/urls.txt
+          cd webflow-mirror
+          # One level of links only: the pages, their images/styles/scripts,
+          # and files they link to on Webflow's CDN (PDFs, photos).
+          wget --input-file=/tmp/urls.txt \
+               --page-requisites --span-hosts --convert-links --adjust-extension \
+               --recursive --level=1 \
+               --domains=andrew-amand.webflow.io,cdn.prod.website-files.com,assets-global.website-files.com,uploads-ssl.webflow.com,d3e54v103j8qbb.cloudfront.net \
+               --reject-regex='(\?|/401)' \
+               -e robots=off --tries=3 --wait=0.3 --no-verbose \
+               --restrict-file-names=nocontrol \
+               || echo "wget finished with some errors (code $?)"
+          cd ..
+          du -sh webflow-mirror/* || true
+          find webflow-mirror -type f -size +90M -print -delete
+
+      - name: Commit the mirror
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add webflow-mirror
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Mirror andrew-amand.webflow.io ($(date -u +%Y-%m-%d))"
+          git push
