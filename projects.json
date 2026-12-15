@@ -49,6 +49,14 @@
       "code": "https://github.com/rxvkbr/zamok-sutin"
     },
     {
+      "id": "kursova-alice",
+      "title": "Аліса в комп'ютерних іграх",
+      "kind": "дослідження · курсова",
+      "text": "Курсова 2017 року про те, як ігри переписують Керрола, в редакції 2026: з Дельозом і психолінгвістикою нонсенсу.",
+      "en": "A 2017 study of Alice in video games, revised in 2026 with Deleuze and the psycholinguistics of nonsense.",
+      "url": "https://rxvkbr.github.io/kursova-robota"
+    },
+    {
       "id": "archive",
       "title": "Архів 2025",
       "kind": "архів",
