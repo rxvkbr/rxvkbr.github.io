@@ -1,68 +1,70 @@
 {
-  "updated": "2026-12-15",
-  "projects": [
-    {
-      "id": "vaibket-fm",
-      "title": "Вайбкет FM",
-      "kind": "радіо · застосунок",
-      "text": "Сатиричне українське радіо, музику якого браузер пише наживо. Станції від класики до прайд-сумішей, без семплів і без петель.",
-      "en": "A satirical Ukrainian radio station whose music the browser composes live.",
-      "url": "https://minvaibvet.pp.ua",
-      "code": "https://github.com/rxvkbr/minvaibvet",
-      "okop": true
-    },
-    {
-      "id": "novynarnia",
-      "title": "Новинарня",
-      "kind": "новини · накази",
-      "text": "Відділ новин Мінвайбвету: накази, реєстр і журнал змін Вайбкет FM.",
-      "en": "The newsroom of Мінвайбвет: decrees, register and changelog of Вайбкет FM.",
-      "url": "https://minvaibvet.pp.ua/novynarnia.html",
-      "code": "https://github.com/rxvkbr/minvaibvet",
-      "okop": true
-    },
-    {
-      "id": "hurtok",
-      "title": "Гурток нормопсихолінгвістики",
-      "kind": "подкаст · лекції",
-      "text": "Подкаст і відкритий корпус лекцій про те, як мова відділяє, з'єднує і зшиває психіку.",
-      "en": "A podcast and an open corpus of lectures on language and the mind.",
-      "url": "https://rxvkbr.github.io/hurtok-psycholinguistics/",
-      "code": "https://github.com/rxvkbr/hurtok-psycholinguistics"
-    },
-    {
-      "id": "bozhestvienna-komediia",
-      "title": "Божествєнна комедія",
-      "kind": "проза · читалка",
-      "text": "Автобіографічний твір, що росте частинами. Читається просто в браузері.",
-      "en": "An autobiographical work, published part by part, with its own reader.",
-      "url": "https://rxvkbr.github.io/bozhestvienna-komediia/",
-      "code": "https://github.com/rxvkbr/bozhestvienna-komediia"
-    },
-    {
-      "id": "zamok-sutin",
-      "title": "Замок Сутінь",
-      "kind": "гра",
-      "text": "Тривимірна гра про замок, що запускається просто в браузері.",
-      "en": "A 3D castle game that runs in the browser.",
-      "url": "https://rxvkbr.github.io/zamok-sutin/",
-      "code": "https://github.com/rxvkbr/zamok-sutin"
-    },
-    {
-      "id": "kursova-alice",
-      "title": "Аліса в комп'ютерних іграх",
-      "kind": "дослідження · курсова",
-      "text": "Курсова 2017 року про те, як ігри переписують Керрола, в редакції 2026: з Дельозом і психолінгвістикою нонсенсу.",
-      "en": "A 2017 study of Alice in video games, revised in 2026 with Deleuze and the psycholinguistics of nonsense.",
-      "url": "https://rxvkbr.github.io/kursova-robota"
-    },
-    {
-      "id": "archive",
-      "title": "Архів 2025",
-      "kind": "архів",
-      "text": "Статті з психолінгвістики українською та англійською, проза, есеї й фото з першої версії сайту.",
-      "en": "Psycholinguistics articles, prose, essays and photos from the first version of the site.",
-      "url": "https://rxvkbr.github.io/arkhiv/"
-    }
-  ]
+ "updated": "2026-12-17",
+ "projects": [
+  {
+   "id": "vaibket-fm",
+   "title": "Вайбкет FM",
+   "kind": "радіо · застосунок",
+   "text": "Сатиричне українське радіо, музику якого браузер пише наживо. Станції від класики до прайд-сумішей, без семплів і без петель.",
+   "en": "A satirical Ukrainian radio station whose music the browser composes live.",
+   "url": "https://minvaibvet.pp.ua",
+   "code": "https://github.com/rxvkbr/minvaibvet",
+   "okop": true
+  },
+  {
+   "id": "novynarnia",
+   "title": "Новинарня",
+   "kind": "новини · накази",
+   "text": "Відділ новин Мінвайбвету: накази, реєстр і журнал змін Вайбкет FM.",
+   "en": "The newsroom of Мінвайбвет: decrees, register and changelog of Вайбкет FM.",
+   "url": "https://minvaibvet.pp.ua/novynarnia.html",
+   "code": "https://github.com/rxvkbr/minvaibvet",
+   "okop": true
+  },
+  {
+   "id": "hurtok",
+   "title": "Гурток нормопсихолінгвістики",
+   "kind": "подкаст · лекції",
+   "text": "Подкаст і відкритий корпус лекцій про те, як мова відділяє, з'єднує і зшиває психіку.",
+   "en": "A podcast and an open corpus of lectures on language and the mind.",
+   "url": "https://rxvkbr.github.io/hurtok-psycholinguistics/",
+   "code": "https://github.com/rxvkbr/hurtok-psycholinguistics"
+  },
+  {
+   "id": "bozhestvienna-komediia",
+   "title": "Божествєнна комедія",
+   "kind": "проза · читалка",
+   "text": "Автобіографічний твір, що росте частинами. Читається просто в браузері.",
+   "en": "An autobiographical work, published part by part, with its own reader.",
+   "url": "https://rxvkbr.github.io/bozhestvienna-komediia/",
+   "code": "https://github.com/rxvkbr/bozhestvienna-komediia"
+  },
+  {
+   "id": "zamok-sutin",
+   "title": "Замок Сутінь",
+   "kind": "гра",
+   "text": "Тривимірна гра про замок, що запускається просто в браузері.",
+   "en": "A 3D castle game that runs in the browser.",
+   "url": "https://rxvkbr.github.io/zamok-sutin/",
+   "code": "https://github.com/rxvkbr/zamok-sutin"
+  },
+  {
+   "id": "archive",
+   "title": "Архів 2025",
+   "kind": "архів",
+   "text": "Статті з психолінгвістики українською та англійською, проза, есеї й фото з першої версії сайту.",
+   "en": "Psycholinguistics articles, prose, essays and photos from the first version of the site.",
+   "url": "https://rxvkbr.github.io/arkhiv/"
+  }
+ ],
+ "articles": [
+  {
+   "id": "kursova-alice",
+   "title": "Аліса в комп'ютерних іграх",
+   "kind": "курсова · 2017, редакція 2026",
+   "text": "Курсова 2017 року про те, як ігри переписують Керрола, в редакції 2026: з Дельозом і психолінгвістикою нонсенсу.",
+   "en": "A 2017 study of Alice in video games, revised in 2026 with Deleuze and the psycholinguistics of nonsense.",
+   "url": "https://rxvkbr.github.io/kursova-robota"
+  }
+ ]
 }

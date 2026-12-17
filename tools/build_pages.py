@@ -73,17 +73,23 @@ def card(p):
 def hub():
     data = json.load(open("projects.json", encoding="utf-8"))
     cards = "\n".join(card(p) for p in data["projects"])
+    articles = "\n".join(card(p) for p in data.get("articles", []))
     body = f"""<main class="wrap">
 <section class="hero">
 <div class="motto">temet nosce</div>
 <h1 class="name"><span class="n">Андрій Аман</span><span class="delta">δ</span></h1>
 <p class="lead" data-en="A psycholinguistics researcher's workshop: every project here is part of one study, a psychiatry of code and technology. Sources, live builds and the 2025 archive.">Майстерня дослідника-психолінгвіста: кожен проєкт тут є частиною одного дослідження, психіатрії коду і технологій. Коди, живі збірки і архів 2025 року.</p>
-<nav class="actions"><a class="btn" href="{HOME}" data-en="Home page">Головна сторінка</a><a class="ghost" href="{CV}">CV</a><a class="ghost" href="/arkhiv/" data-en="Archive">Архів</a></nav>
+<nav class="actions"><a class="btn" href="{HOME}" data-en="Home page">Головна сторінка</a><a class="ghost" href="{CV}">CV</a><a class="ghost" href="#statti" data-en="Articles">Статті</a><a class="ghost" href="/arkhiv/" data-en="Archive">Архів</a></nav>
 </section>
 <div class="label" data-en="Projects · December 2026">Проєкти · грудень 2026</div>
 <h2 class="h2" data-en="What I'm working on">Над чим я працюю</h2>
 <section class="grid">
 {cards}
+</section>
+<div class="label" id="statti" data-en="Articles">Статті</div>
+<h2 class="h2" data-en="Research and essays">Дослідження й статті</h2>
+<section class="grid">
+{articles}
 </section>
 </main>
 """
